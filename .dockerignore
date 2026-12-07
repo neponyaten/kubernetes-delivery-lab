@@ -1,0 +1,7 @@
+*
+!Dockerfile
+!app/
+!app/server.py
+!services/
+!services/*/
+!services/*/service.json
